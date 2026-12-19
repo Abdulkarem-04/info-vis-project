@@ -97,6 +97,13 @@ stress_colors = {
     '4_Critical (>25/M)': '#e74c3c'
 }
 
+country_colors = {
+    'Israel': '#1f77b4',       # Deep Clinical Blue
+    'Japan': '#ff7f0e',        # Distinct Amber Orange
+    'Malaysia': '#00a896',     # Vibrant Emerald Teal
+    'South Korea': '#7b2cbf'   # Distinct Royal Purple
+}
+
 # 5. Clear Navigation via Thematic Tabs (Rubric 3e: Clear navigation & Meaningful layout)
 tab1, tab2, tab3, tab4 = st.tabs([
     "1. Longitudinal Trends & Mortality",
@@ -115,6 +122,7 @@ with tab1:
         x='date',
         y=icu_col,
         color='location',
+        color_discrete_map=country_colors,
         title=f"Chart 3: Timeline of {icu_label} Across Selected Countries (Line Chart)",
         labels={'date': 'Timeline (Date)', icu_col: icu_label, 'location': 'Country'}
     )
@@ -131,6 +139,7 @@ with tab1:
         x=icu_col,
         y=death_col,
         color='location',
+        color_discrete_map=country_colors,
         hover_data=['date', 'cases_per_million', 'vax_per_hundred'],
         opacity=0.65,
         title=f"Chart 4: Relationship Between {icu_label} and {death_label} (Scatter Plot)",
@@ -154,6 +163,7 @@ with tab2:
             df_filtered,
             x=icu_col,
             color='location',
+            color_discrete_map=country_colors,
             nbins=30,
             barmode='overlay',
             opacity=0.65,
@@ -174,6 +184,7 @@ with tab2:
             x='location',
             y=icu_col,
             color='location',
+            color_discrete_map=country_colors,
             points='outliers',
             title=f"Chart 2: Medians, IQR Spread, and Outliers of {icu_label} (Box Plot)",
             labels={'location': 'Country', icu_col: icu_label}

@@ -122,3 +122,13 @@
 > *   **Dashboard Framework Initialization (Rubric 3e):** Deployed the foundational Streamlit web application (`app.py`) backed by `@st.cache_data` memory caching for sub-second reactive filtering across all 3,660 records.
 > *   **Interactive Filter Implementation (Rubric 3e):** Engineered three reactive sidebar controls (exceeding the minimum 2-filter rubric requirement): (1) Multi-country selector (`location`), (2) Chronological surveillance window slider (`date`), and (3) Analytical scale toggle (*Population-Adjusted Per Million* vs. *Raw Unadjusted Counts*).
 > *   **Information Design & UI Audit:** Removed informal cartoon emojis (`🏥`, `🎛️`, `✅`) from the user interface. *Justification:* In clinical and academic decision-support systems, decorative emojis introduce visual noise and reduce institutional credibility. Adopted clean typographic hierarchy and structured layout framing.
+
+> **Log Entry #15 — Dashboard Verification, Color Accessibility Audit, & Revised Deadline Strategy (Phase 5.2)**
+> **Timestamp:** Saturday, Dec 19, 2026 — 16:05 MYT (08:05 UTC)
+> 
+> *   **Full Dashboard Verification (Rubric 3e):** Confirmed all 4 thematic navigation tabs, 6 interactive Plotly visualizations, 4 dynamic KPI summary cards, and 3 reactive sidebar filters are operational on `localhost:8501`.
+> *   **Visual Accessibility Audit (Information Design):** Audited rendered screenshots of Tabs 1 & 2 and identified a subtle Streamlit theming artifact: Streamlit's default Plotly theme mapped the 4 countries into two shades of blue (`Israel`, `Japan`) and two shades of red/pink (`Malaysia`, `South Korea`), reducing visual separability and causing `Malaysia` (red) to clash visually with the red `Critical Overload (>25/M)` threshold line. *Action:* Enforce an explicit, colorblind-safe qualitative palette (`country_colors`) across Charts 1–4.
+> *   **Revised Deliverable Schedule (Course Announcement):**
+>     1. **22 Dec 2026 (72 Hours Remaining):** Submit **Full Project Report** covering Part A (Objective, Tool Justification, 3a–3e). *No Research Paper required for this submission.*
+>     2. **January 2027:** Individual Research Paper submission (based on this completed project).
+>     3. **14 Jan 2027:** Final Test (80 MCQs — dedicated Study & Assessment Mode scheduled post-report).
