@@ -132,3 +132,11 @@
 >     1. **22 Dec 2026 (72 Hours Remaining):** Submit **Full Project Report** covering Part A (Objective, Tool Justification, 3a–3e). *No Research Paper required for this submission.*
 >     2. **January 2027:** Individual Research Paper submission (based on this completed project).
 >     3. **14 Jan 2027:** Final Test (80 MCQs — dedicated Study & Assessment Mode scheduled post-report).
+
+> **Log Entry #16 — Colorblind-Safe Palette Verification, Scale Reversal Proof, & Phase 5 Completion (Milestone 2)**
+> **Timestamp:** Saturday, Dec 19, 2026 — 16:45 MYT (08:45 UTC)
+> 
+> *   **Color Accessibility Fix Verified:** Replaced Streamlit's default paired-blue/paired-red cycle with four maximally distinct qualitative hues (`#1f77b4` Israel, `#ff7f0e` Japan, `#00a896` Malaysia, `#7b2cbf` South Korea). Eliminated visual collision with the red `Critical Overload (>25/M)` threshold line across Tabs 1 & 2.
+> *   **Interactive Scale Reversal Verified (Filter #3):** Confirmed visually that switching Filter #3 from *Population-Adjusted (Per Million)* to *Raw Counts (Unadjusted)* completely inverts the visual hierarchy—Japan transitions from remaining strictly below the `25/M` overload threshold to dominating the chart at `3,034` raw ICU patients.
+> *   **Team Update:** Teammate **Htet Htet** formally onboarded to the group repository. Established a strict division of scope for the January 2027 Individual Research Papers to guarantee zero thematic overlap while completing the shared December 22 Full Project Report.
+> *   **Milestone Achieved:** **Phase 5 (Interactive Dashboard — Section 3e)** is technically complete pending final attribution footer and Git commit.

@@ -251,3 +251,10 @@ with tab4:
 
     st.subheader("Filtered Dataset Preview")
     st.dataframe(df_filtered, use_container_width=True, height=300)
+    
+# 6. Institutional Attribution & Data Provenance Footer
+st.divider()
+st.caption(
+    "CCS3133 Information Visualisation | Developed by Abdulkarem Abubakar Ajogal & Htet Htet Nweni Kyaw | "
+    "Data Source: Our World in Data (OWID) COVID-19 Dataset (Active Window: 2020-09-01 to 2023-03-04)"
+)
