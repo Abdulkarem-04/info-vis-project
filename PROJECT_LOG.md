@@ -147,3 +147,40 @@
 > *   **Repository Status:** Institutional attribution footer added to `app.py` and committed to GitHub.
 > *   **Lecturer Format Clarification:** Confirmed *"No specific format; follow the report structure"* alongside code submission. Locked the Full Project Report architecture strictly to **Part A (Sections 1, 2, and 3a–3e)** of the official CCS3133 rubric so every grading criterion is mapped 1-to-1.
 > *   **Cloud Deployment Strategy:** Approved live deployment to **Streamlit Community Cloud** (`share.streamlit.io`) using a minimal, portable `requirements.txt` (`streamlit`, `pandas`, `plotly`) to avoid Python 3.14 / Arch Linux dependency conflicts in cloud containers. This provides the examiner with a direct clickable web URL alongside the GitHub repository link.
+
+> **Log Entry #18 — Live Cloud Deployment Verified & Report Production Initiated (Phase 5 Complete $\rightarrow$ Phase 6 Report)**
+> **Timestamp:** Sunday, Dec 20, 2026 — 18:55 MYT (10:55 UTC)
+> 
+> *   **Production Cloud Deployment:** Successfully deployed the interactive dashboard via **Streamlit Community Cloud** (`commit a0fb6f3`, notebook standardized as `owdc19.ipynb`).
+>     *   *Live Web Dashboard URL:* `https://info-vis-project-dvvoqrl9m6trhhktbhytll.streamlit.app/`
+>     *   *Source Code Repository:* `https://github.com/Abdulkarem-04/info-vis-project`
+> *   **Full Project Report Workflow:** Selected **Google Docs** for final document assembly and PDF export. Partitioned report drafting into 3 structured batches strictly aligned with **Part A (Sections 1, 2, 3a–3e)** of the CCS3133 rubric:
+>     *   *Batch 1:* Cover Page, Section 1 (Topic/Overview), Section 2 (Tools Justification), Section 3 (Dataset Selection — Rubric 3a).
+>     *   *Batch 2:* Section 4 (Data Pre-processing — Rubric 3b), Section 5 (EDA & Discoveries — Rubric 3c).
+>     *   *Batch 3:* Section 6 (6 Visualizations — Rubric 3d), Section 7 (Interactive Dashboard & Evaluation — Rubric 3e), Section 8 (Conclusion & Appendix).
+
+> **Log Entry #19: Report Batch 1 Completed & Batch 2 Initiated (Sections 4 & 5)**
+> **Timestamp:** Sunday, Dec 20, 2026, 19:46 MYT (11:46 UTC)
+> 
+> *   **Progress:** Completed Google Docs formatting for Report Batch 1 (Cover Page, Sections 1, 2, and 3). Archived full `PROJECT_LOG.md` with Google Drive reference.
+> *   **Editorial Constraint Applied:** Removed all em-dashes (`—`) across report prose to maintain clean, formal academic punctuation.
+> *   **Current Milestone:** Drafting Report Batch 2 covering Rubric Sections 3b (Data Pre-processing) and 3c (Exploratory Data Analysis & Key Discoveries).
+
+> **Log Entry #20: Report Batch 2 Completed & Batch 3 (Final Report Assembly) Delivered**
+> **Timestamp:** Sunday, Dec 20, 2026, 19:52 MYT (11:52 UTC)
+> 
+> *   **Progress:** Completed Google Docs assembly for Report Batch 2 (Sections 4 and 5).
+> *   **Final Report Batch Delivered:** Drafted Sections 6 (all 6 visualizations and selection justifications for Rubric 3d), 7 (interactive dashboard architecture, live scale reversal demonstration, and decision-making effectiveness evaluation for Rubric 3e), Section 8 (Conclusion and Policy Recommendations), and the Appendix (code architecture and live deployment links).
+> *   **Project Status:** All technical and reporting deliverables for the **22 December 2026 Full Project Report** are ready for screenshot insertion, final QA, and PDF export (more than 52 hours ahead of deadline).
+
+> **Log Entry #21: Full 19-Page Project Report QA Audit Completed**
+> **Timestamp:** Sunday, Dec 20, 2026, 21:14 MYT (13:14 UTC)
+> 
+> *   **Deliverable Audited:** Exported 19-page PDF report for **Albukhary International University (CCS3133_S1_2026)** authored by Htet Htet Nweni Kyaw (`AIU24102182`) and Abdulkarem Abubakar Ajogal (`AIU24102323`).
+> *   **Audit Verdict:** Technically complete, zero em-dashes, all 6 rubric visualizations verified, live cloud URL and custom student attribution footer visibly confirmed in rendered figures. Identified **5 rapid formatting/consistency polishes** (ToC page `0` fix, March vs. May 2023 date alignment, formal Figure 1–9 captions, Correlation table split, and Page 18 whitespace reduction) prior to final LMS upload.
+
+> **Log Entry #22: Pass-2 Final QA Verification & Official PM Sign-Off**
+> **Timestamp:** Sunday, Dec 20, 2026, 21:40 MYT (13:40 UTC)
+> 
+> *   **QA Fixes Verified:** Confirmed pinned repeating table headers (Pages 4 and 5), cleaned executive headings (removed `"Rubric"` tags), intact Correlation Matrix on Page 9, corrected `"March 2023"` temporal consistency in Section 4.4 (Page 7), and formal italic captions for all nine visuals (`Figures 1–9`).
+> *   **Final PM Verdict:** **APPROVED FOR LMS SUBMISSION** ahead of the **22 December 2026 (11:59 PM)** deadline, pending a 2-minute visual page-break tidy-up noted by the author.
