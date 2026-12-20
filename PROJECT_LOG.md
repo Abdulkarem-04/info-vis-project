@@ -140,3 +140,10 @@
 > *   **Interactive Scale Reversal Verified (Filter #3):** Confirmed visually that switching Filter #3 from *Population-Adjusted (Per Million)* to *Raw Counts (Unadjusted)* completely inverts the visual hierarchy—Japan transitions from remaining strictly below the `25/M` overload threshold to dominating the chart at `3,034` raw ICU patients.
 > *   **Team Update:** Teammate **Htet Htet** formally onboarded to the group repository. Established a strict division of scope for the January 2027 Individual Research Papers to guarantee zero thematic overlap while completing the shared December 22 Full Project Report.
 > *   **Milestone Achieved:** **Phase 5 (Interactive Dashboard — Section 3e)** is technically complete pending final attribution footer and Git commit.
+
+> **Log Entry #17 — Phase 5 Git Commit, Report Structure Lock, & Cloud Deployment Plan (Phase 5.3)**
+> **Timestamp:** Sunday, Dec 20, 2026 — 18:33 MYT (10:33 UTC)
+> 
+> *   **Repository Status:** Institutional attribution footer added to `app.py` and committed to GitHub.
+> *   **Lecturer Format Clarification:** Confirmed *"No specific format; follow the report structure"* alongside code submission. Locked the Full Project Report architecture strictly to **Part A (Sections 1, 2, and 3a–3e)** of the official CCS3133 rubric so every grading criterion is mapped 1-to-1.
+> *   **Cloud Deployment Strategy:** Approved live deployment to **Streamlit Community Cloud** (`share.streamlit.io`) using a minimal, portable `requirements.txt` (`streamlit`, `pandas`, `plotly`) to avoid Python 3.14 / Arch Linux dependency conflicts in cloud containers. This provides the examiner with a direct clickable web URL alongside the GitHub repository link.
